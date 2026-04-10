@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Urban Stitch</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    overflow-x: hidden;
+}
+
+/* HEADER */
+header {
+    background: #111;
+    color: #fff;
+    padding: 15px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav a {
+    color: #fff;
+    margin-left: 20px;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: #f4a261;
+}
+
+/* HERO */
+.hero {
+    position: relative;
+    height: 90vh;
+    background: linear-gradient(to right, #111, #333);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-align: center;
+    overflow: hidden;
+}
+
+.hero h2 {
+    font-size: 48px;
+}
+
+.hero p {
+    margin: 10px 0;
+}
+
+.btn {
+    padding: 10px 25px;
+    background: #f4a261;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+/* FLOATING ANIMATIONS */
+.floating {
+    position: absolute;
+    width: 80px;
+    opacity: 0.8;
+    animation: float 6s infinite ease-in-out;
+}
+
+.floating:nth-child(1) { top: 10%; left: 5%; animation-delay: 0s; }
+.floating:nth-child(2) { top: 20%; right: 10%; animation-delay: 2s; }
+.floating:nth-child(3) { bottom: 15%; left: 15%; animation-delay: 4s; }
+.floating:nth-child(4) { bottom: 10%; right: 20%; animation-delay: 1s; }
+.floating:nth-child(5) { top: 50%; left: 45%; animation-delay: 3s; }
+
+@keyframes float {
+    0% { transform: translateY(0px) rotate(0deg); }
+    50% { transform: translateY(-30px) rotate(10deg); }
+    100% { transform: translateY(0px) rotate(0deg); }
+}
+
+/* SECTION */
+.section {
+    padding: 50px;
+    text-align: center;
+}
+
+.products {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.card {
+    width: 250px;
+    margin: 20px;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+.card img {
+    width: 100%;
+}
+
+footer {
+    background: #111;
+    color: #fff;
+    text-align: center;
+    padding: 15px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Urban Stitch</h1>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Shop</a>
+        <a href="#">Collection</a>
+        <a href="#">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+
+    <!-- FLOATING GRAPHICS -->
+    <img src="https://cdn-icons-png.flaticon.com/512/892/892458.png" class="floating" alt="Tshirt">
+    <img src="https://cdn-icons-png.flaticon.com/512/892/892466.png" class="floating" alt="Jeans">
+    <img src="https://cdn-icons-png.flaticon.com/512/892/892473.png" class="floating" alt="Jacket">
+    <img src="https://cdn-icons-png.flaticon.com/512/3212/3212608.png" class="floating" alt="Thread">
+    <img src="https://cdn-icons-png.flaticon.com/512/892/892458.png" class="floating" alt="Tshirt">
+
+    <div>
+        <h2>Urban Stitch</h2>
+        <p>Trendy T-Shirts • Jeans • Denim Jackets • Premium Threads</p>
+        <a href="#" class="btn">Explore Now</a>
+    </div>
+</section>
+
+<section class="section">
+    <h2>Featured Products</h2>
+    <div class="products">
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1523381210434-271e8be1f52b">
+            <h3>Graphic T-Shirts</h3>
+        </div>
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1520975916090-3105956dac38">
+            <h3>Denim Jackets</h3>
+        </div>
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1512436991641-6745cdb1723f">
+            <h3>Jeans Collection</h3>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Urban Stitch | Fashion Redefined</p>
+</footer>
+
+</body>
+</html>
